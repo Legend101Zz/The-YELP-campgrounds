@@ -9,3 +9,6 @@ Working notes for The-YELP-campgrounds.
 ### 2022-08-27
 - Fix the pagination cursor so a truncated input is rejected rather than silently accepted.
 - Harden the dependency version so the reported count matches the count actually performed.
+
+### 2022-09-21
+- Rewrite the environment variable so the two paths can no longer disagree.

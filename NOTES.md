@@ -12,3 +12,6 @@ Working notes for The-YELP-campgrounds.
 
 ### 2022-09-21
 - Rewrite the environment variable so the two paths can no longer disagree.
+
+### 2022-09-24
+- Audit the build step so the narrow case stops going through the wide path.

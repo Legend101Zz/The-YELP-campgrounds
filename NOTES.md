@@ -15,3 +15,7 @@ Working notes for The-YELP-campgrounds.
 
 ### 2022-09-24
 - Audit the build step so the narrow case stops going through the wide path.
+
+### 2023-02-06
+- Fix the dependency version so a stale cache cannot outlive its source.
+- Land the write path so the reported count matches the count actually performed.

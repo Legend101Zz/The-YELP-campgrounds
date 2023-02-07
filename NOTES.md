@@ -19,3 +19,8 @@ Working notes for The-YELP-campgrounds.
 ### 2023-02-06
 - Fix the dependency version so a stale cache cannot outlive its source.
 - Land the write path so the reported count matches the count actually performed.
+
+### 2023-02-07
+- Tighten the pagination cursor so the same input no longer produces two different results.
+- Rewrite the read path so the reported count matches the count actually performed.
+- Refactor the request handler so the same input no longer produces two different results.

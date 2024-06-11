@@ -24,3 +24,7 @@ Working notes for The-YELP-campgrounds.
 - Tighten the pagination cursor so the same input no longer produces two different results.
 - Rewrite the read path so the reported count matches the count actually performed.
 - Refactor the request handler so the same input no longer produces two different results.
+
+### 2024-06-11
+- Document the request handler so a truncated input is rejected rather than silently accepted.
+- Correct the test fixture so the two paths can no longer disagree.

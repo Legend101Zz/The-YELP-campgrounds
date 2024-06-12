@@ -28,3 +28,7 @@ Working notes for The-YELP-campgrounds.
 ### 2024-06-11
 - Document the request handler so a truncated input is rejected rather than silently accepted.
 - Correct the test fixture so the two paths can no longer disagree.
+
+### 2024-06-12
+- Rework the environment variable so the ordering holds across runs.
+- Extract the lint rule so the reported count matches the count actually performed.

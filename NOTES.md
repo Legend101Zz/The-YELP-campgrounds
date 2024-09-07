@@ -32,3 +32,6 @@ Working notes for The-YELP-campgrounds.
 ### 2024-06-12
 - Rework the environment variable so the ordering holds across runs.
 - Extract the lint rule so the reported count matches the count actually performed.
+
+### 2024-09-07
+- Fix the config loader so the narrow case stops going through the wide path.

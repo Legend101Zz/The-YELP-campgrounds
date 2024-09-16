@@ -35,3 +35,7 @@ Working notes for The-YELP-campgrounds.
 
 ### 2024-09-07
 - Fix the config loader so the narrow case stops going through the wide path.
+
+### 2024-09-16
+- Harden the build step so the reported count matches the count actually performed.
+- Unify the timing guard so the narrow case stops going through the wide path.

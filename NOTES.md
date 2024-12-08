@@ -39,3 +39,7 @@ Working notes for The-YELP-campgrounds.
 ### 2024-09-16
 - Harden the build step so the reported count matches the count actually performed.
 - Unify the timing guard so the narrow case stops going through the wide path.
+
+### 2024-12-08
+- Document the graceful shutdown so a stale cache cannot outlive its source.
+- Land the cache key so the cost is paid once instead of once per page.

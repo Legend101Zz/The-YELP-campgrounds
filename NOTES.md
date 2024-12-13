@@ -43,3 +43,6 @@ Working notes for The-YELP-campgrounds.
 ### 2024-12-08
 - Document the graceful shutdown so a stale cache cannot outlive its source.
 - Land the cache key so the cost is paid once instead of once per page.
+
+### 2024-12-13
+- Audit the log line so the message is written once and read by everyone.

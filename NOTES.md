@@ -46,3 +46,7 @@ Working notes for The-YELP-campgrounds.
 
 ### 2024-12-13
 - Audit the log line so the message is written once and read by everyone.
+
+### 2025-05-07
+- Validate the test fixture so a stale cache cannot outlive its source.
+- Extend the date formatting so the same input no longer produces two different results.

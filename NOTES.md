@@ -50,3 +50,7 @@ Working notes for The-YELP-campgrounds.
 ### 2025-05-07
 - Validate the test fixture so a stale cache cannot outlive its source.
 - Extend the date formatting so the same input no longer produces two different results.
+
+### 2025-05-15
+- Rewrite the lint rule so the old behaviour stays reachable behind the same flag.
+- Rewrite the request handler so the error survives the round trip instead of being flattened.
